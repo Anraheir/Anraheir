@@ -20,12 +20,11 @@ game, TV or film productions embracing real-time
   <img src="https://img.shields.io/badge/Maya-2CABE1?style=for-the-badge&logo=autodesk&logoColor=white" alt="Maya"/> 
   <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine"/> 
   <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"/> 
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop"/> 
   <img src="https://img.shields.io/badge/ZBrush-9E652E?style=for-the-badge&logo=zbrush&logoColor=white" alt="ZBrush"/> 
   <img src="https://img.shields.io/badge/Substance%20Painter-FF6C37?style=for-the-badge&logo=adobe&logoColor=white" alt="Substance Painter"/> 
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop"/> 
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender"/> 
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> 
-  <img src="https://img.shields.io/badge/TortoiseSVN-5D87BF?style=for-the-badge&logo=subversion&logoColor=white" alt="Tortoise SVN"/> 
 </p>
 
 ---
