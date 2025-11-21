@@ -35,7 +35,7 @@ game, TV or film productions embracing real-time
   <a href="https://www.linkedin.com/in/sebastian-mengual/" target="_blank">
     <img src="https://img.icons8.com/fluency/48/000000/linkedin.png" alt="LinkedIn"/>
   </a>
-  <a href="https://www.artstation.com/baaz" target="_blank">
+  <a href="https://www.artstation.com/sebastianmengual" target="_blank">
     <img src="https://img.icons8.com/color/48/000000/artstation.png" alt="ArtStation"/>
   </a>
   <a href="https://www.sebastianmengual.com/" target="_blank">
